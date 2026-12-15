@@ -1,4 +1,2 @@
 # images
-ลิงก์ logo image ของบริษัท
-"image": "https://github.com/BaseLaw-SEO/images/blob/main/LoGo_removebg.......png?raw=true",
-"logo": "https://github.com/BaseLaw-SEO/images/blob/main/LoGo_removebg.......png?raw=true",
+ลิงก์ logo image ของบริษัท ใช้ สร้าง SEO กับGoogle ในการฝังไว้กับ landing page
